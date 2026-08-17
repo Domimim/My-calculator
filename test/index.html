@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Production Calculator</title>
+  <style>
+    body {
+      font-size: 24px;
+      padding: 30px;
+      font-family: Arial, sans-serif;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 15px;
+    }
+
+    input {
+      font-size: 22px;
+      padding: 10px;
+      width: 200px;
+      margin-left: 10px;
+    }
+
+    p {
+      font-size: 22px;
+    }
+
+    span {
+      font-weight: bold;
+      color: #2a6df5;
+    }
+
+    h3 {
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <h3>Inputs</h3>
+
+  <label>Item Size: <input type="text" id="itemSize" inputmode="decimal" pattern="^-?\d*\.?\d*$"></label>
+  <label>Gap Size: <input type="text" id="gapSize" inputmode="decimal" pattern="^-?\d*\.?\d*$"></label>
+  <label>Items Per Set: <input type="text" id="itemsPerSet" inputmode="decimal" pattern="^-?\d*\.?\d*$"></label>
+  <label>Units Per Batch: <input type="text" id="unitsPerBatch" inputmode="decimal" pattern="^-?\d*\.?\d*$"></label>
+  <label>Order Quantity: <input type="text" id="orderQty" inputmode="decimal" pattern="^-?\d*\.?\d*$"></label>
+  <label>Items Across: <input type="text" id="itemsAcross" inputmode="decimal" pattern="^-?\d*\.?\d*$"></label>
+
+  <hr>
+
+  <h3>Totals</h3>
+
+  <p>Repeat: <span id="repeat">0</span></p>
+  <p>Total Repeat: <span id="totalRepeat">0</span></p>
+  <p>Total Repeat (mm): <span id="totalRepeatMM">0</span></p>
+  <p>Distance (inches): <span id="distanceInches">0</span></p>
+  <p>Footage: <span id="footage">0</span></p>
+  <p>Meters: <span id="meters">0</span></p>
+  <p>Batches: <span id="batches">0</span></p>
+  <p>Sets: <span id="sets">0</span></p>
+
+  <script src="script.js"></script>
+</body>
+</html>
